@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TasaCalc</string>
+    <string name="title_activity_main">TasaCalc</string>
+    <string name="package_name">com.luisenderman.tasacalc</string>
+    <string name="custom_url_scheme">com.luisenderman.tasacalc</string>
+</resources>
